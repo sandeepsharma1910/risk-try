@@ -1,0 +1,29 @@
+# Core financial data and analysis libraries
+yfinance==0.2.28
+pandas==2.1.4
+pandas-datareader==0.10.0
+numpy==1.24.3
+scipy==1.11.4
+
+# Data visualization
+matplotlib==3.8.2
+
+# HTTP requests for API calls
+requests==2.31.0
+
+# Python standard library dependencies (included with Python)
+# tkinter - GUI framework (built-in)
+# threading - Multi-threading support (built-in)
+# datetime - Date and time handling (built-in)
+# json - JSON parsing (built-in)
+# sys - System-specific parameters (built-in)
+# os - Operating system interface (built-in)
+# gc - Garbage collection (built-in)
+# time - Time-related functions (built-in)
+# warnings - Warning control (built-in)
+# functools - Higher-order functions (built-in)
+
+# Optional: For enhanced functionality (not currently used but may be useful)
+# plotly==5.17.0  # Interactive plotting
+# dash==2.14.2  # Web applications
+# dash-bootstrap-components==1.5.0  # Bootstrap components for Dash

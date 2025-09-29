@@ -1,0 +1,44 @@
+{
+  "environment": "development",
+  "primary_data_source": "yahoo_finance",
+  "api": {
+    "fred_api_key": "6a619567352c3b7c1ea96003a534394f",
+    "alpha_vantage_key": "A5L2IUJTORV594QE",
+    "timeout": 30,
+    "max_retries": 3,
+    "rate_limit_delay": 0.1
+  },
+  "cache": {
+    "enabled": true,
+    "directory": "cache",
+    "max_age_hours": 1,
+    "max_size_mb": 100,
+    "cleanup_interval_hours": 6
+  },
+  "gui": {
+    "theme": "modern",
+    "window_width": 1200,
+    "window_height": 800,
+    "auto_refresh_interval": 300,
+    "chart_style": "seaborn-v0_8",
+    "font_family": "Segoe UI",
+    "font_size": 10,
+    "enable_animations": true
+  },
+  "logging": {
+    "level": "DEBUG",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file_enabled": true,
+    "file_path": "logs/financial_analysis.log",
+    "max_file_size_mb": 10,
+    "backup_count": 5,
+    "console_enabled": true
+  },
+  "performance": {
+    "enable_monitoring": true,
+    "memory_threshold_mb": 500,
+    "cpu_threshold_percent": 80.0,
+    "gc_interval_seconds": 300,
+    "thread_pool_size": 4
+  }
+}
